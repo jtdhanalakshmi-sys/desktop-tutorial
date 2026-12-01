@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="JK Computer Services - Computer and laptop service, printer service, toner refill and Windows installation in Rajapalayam." />
+  <title>JK Computer Services | Computer & Printer Solutions</title>
+  <style>
+    :root { --navy:#0b1830; --blue:#2563eb; --cyan:#38bdf8; --ink:#172033; --muted:#657086; --light:#f4f7fb; --white:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Arial, Helvetica, sans-serif; color:var(--ink); background:var(--white); line-height:1.6; }
+    a { text-decoration:none; }
+    .container { width:min(1120px, 92%); margin:auto; }
+    header { background:rgba(11,24,48,.97); color:white; position:sticky; top:0; z-index:10; border-bottom:1px solid rgba(255,255,255,.08); }
+    .nav { min-height:72px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { display:flex; align-items:center; gap:12px; color:white; font-weight:800; letter-spacing:.2px; }
+    .brand-mark { width:42px; height:42px; border-radius:12px; display:grid; place-items:center; background:linear-gradient(135deg,var(--blue),var(--cyan)); font-size:20px; }
+    .brand small { display:block; color:#b9c8df; font-size:11px; font-weight:500; letter-spacing:1.5px; }
+    nav { display:flex; gap:25px; align-items:center; }
+    nav a { color:#dbe6f7; font-size:14px; }
+    nav a:hover { color:var(--cyan); }
+    .nav-cta { background:var(--blue); color:white; padding:10px 16px; border-radius:10px; font-weight:700; }
+    .hero { background:radial-gradient(circle at 85% 20%,#1e477b 0,transparent 34%),linear-gradient(135deg,#0b1830,#102d53); color:white; padding:86px 0 92px; overflow:hidden; }
+    .hero-grid { display:grid; grid-template-columns:1.15fr .85fr; gap:50px; align-items:center; }
+    .eyebrow { color:#7dd3fc; font-size:13px; font-weight:800; letter-spacing:2px; text-transform:uppercase; margin-bottom:18px; }
+    h1 { font-size:clamp(38px,5vw,62px); line-height:1.08; letter-spacing:-1.5px; margin-bottom:22px; }
+    h1 span { color:#60c8ff; }
+    .hero p { max-width:560px; color:#c8d6e9; font-size:17px; margin-bottom:30px; }
+    .actions { display:flex; flex-wrap:wrap; gap:13px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:14px 20px; border-radius:11px; font-weight:800; transition:transform .2s,opacity .2s; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-primary { background:#25d366; color:#052a17; }
+    .btn-outline { border:1px solid #607894; color:white; }
+    .tech-card { background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.04)); border:1px solid rgba(255,255,255,.16); border-radius:26px; padding:30px; box-shadow:0 25px 70px rgba(0,0,0,.2); }
+    .device { background:#071225; border:7px solid #31445f; border-radius:18px; padding:14px; transform:rotate(2deg); }
+    .screen { min-height:205px; border-radius:8px; background:linear-gradient(145deg,#0e3a6b,#0b1830); display:grid; place-items:center; text-align:center; padding:20px; }
+    .screen-icon { font-size:58px; margin-bottom:8px; }
+    .screen strong { display:block; color:white; font-size:20px; }
+    .screen span { color:#a8c6e9; font-size:12px; }
+    .device-base { height:13px; width:112%; margin-left:-6%; background:linear-gradient(#9aabc0,#53647b); border-radius:0 0 12px 12px; }
+    .mini-services { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:20px; }
+    .mini { background:rgba(5,16,34,.45); border:1px solid rgba(255,255,255,.1); border-radius:12px; padding:13px; color:#e8f3ff; font-size:13px; }
+    .mini b { display:block; font-size:20px; margin-bottom:2px; }
+    section { padding:76px 0; }
+    .section-head { text-align:center; max-width:650px; margin:0 auto 42px; }
+    .section-head .eyebrow { color:var(--blue); margin-bottom:10px; }
+    h2 { font-size:clamp(29px,3.5vw,42px); line-height:1.2; margin-bottom:13px; color:var(--navy); }
+    .section-head p { color:var(--muted); }
+    .services { background:var(--light); }
+    .cards { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+    .card { background:white; border:1px solid #e6ebf2; border-radius:18px; padding:25px 22px; box-shadow:0 8px 25px rgba(20,40,80,.04); }
+    .card-icon { width:52px; height:52px; display:grid; place-items:center; border-radius:15px; background:#eaf2ff; font-size:26px; margin-bottom:18px; }
+    .card h3 { font-size:18px; margin-bottom:9px; color:var(--navy); }
+    .card p { color:var(--muted); font-size:14px; }
+    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+    .about-panel { background:var(--navy); color:white; padding:34px; border-radius:22px; }
+    .about-panel h3 { font-size:25px; margin-bottom:12px; }
+    .about-panel p { color:#c5d4e8; }
+    .checks { list-style:none; margin-top:22px; display:grid; gap:12px; }
+    .checks li { color:#e6f0ff; }
+    .checks li::before { content:'✓'; color:#5eead4; font-weight:900; margin-right:10px; }
+    .about-copy p { color:var(--muted); margin:14px 0 20px; }
+    .contact { background:var(--light); }
+    .contact-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:24px; }
+    .contact-card { background:white; border:1px solid #e6ebf2; border-radius:18px; padding:28px; }
+    .contact-item { display:flex; gap:14px; margin:18px 0; align-items:flex-start; }
+    .contact-item .icon { width:42px; height:42px; flex:0 0 42px; display:grid; place-items:center; background:#eaf2ff; border-radius:12px; }
+    .contact-item small { display:block; color:var(--muted); }
+    .contact-item a,.contact-item strong { color:var(--ink); font-weight:700; overflow-wrap:anywhere; }
+    .map-placeholder { min-height:100%; display:flex; flex-direction:column; justify-content:center; background:linear-gradient(135deg,#dceeff,#f6f9ff); border-radius:18px; padding:32px; text-align:center; }
+    .map-placeholder .pin { font-size:48px; }
+    .map-placeholder p { color:var(--muted); margin:10px 0 20px; }
+    footer { background:#071225; color:#c4d2e5; padding:25px 0; font-size:13px; }
+    .footer-row { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    .float-wa { position:fixed; right:20px; bottom:20px; z-index:20; background:#25d366; color:#052a17; border-radius:50px; padding:14px 18px; font-weight:800; box-shadow:0 10px 30px rgba(0,0,0,.2); }
+    @media(max-width:850px) { .hero-grid,.about-grid,.contact-grid { grid-template-columns:1fr; } .hero { padding:65px 0; } .cards { grid-template-columns:repeat(2,1fr); } .tech-card { max-width:520px; margin:auto; width:100%; } }
+    @media(max-width:560px) { nav a:not(.nav-cta) { display:none; } .nav { min-height:64px; } .cards { grid-template-columns:1fr; } section { padding:58px 0; } .hero p { font-size:15px; } .btn { width:100%; } .float-wa { right:12px; bottom:12px; padding:12px 15px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="JK Computer Services home">
+        <span class="brand-mark">JK</span>
+        <span>JK Computer Services<small>COMPUTER • PRINTER • IT SUPPORT</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Your local technology service partner</div>
+          <h1>Reliable tech support.<br><span>Right when you need it.</span></h1>
+          <p>Computer, laptop and printer service you can count on. JK Computer Services helps keep your devices ready for work, study and everyday use.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://wa.me/919443455930?text=Hello%20JK%20Computer%20Services%2C%20I%20need%20a%20service%20enquiry." target="_blank" rel="noopener">✆ WhatsApp us</a>
+            <a class="btn btn-outline" href="tel:+919443455930">☎ Call 94434 55930</a>
+          </div>
+        </div>
+        <div class="tech-card" aria-label="Computer and printer service illustration">
+          <div class="device"><div class="screen"><div><div class="screen-icon">💻</div><strong>Tech care made simple</strong><span>Computer • Laptop • Printer</span></div></div></div>
+          <div class="device-base"></div>
+          <div class="mini-services"><div class="mini"><b>🖨️</b>Printer Service</div><div class="mini"><b>🛠️</b>Computer Repair</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">What we do</div><h2>Services for your everyday tech</h2><p>From device troubleshooting to printer support, we're here to help with your technology needs.</p></div>
+        <div class="cards">
+          <article class="card"><div class="card-icon">💻</div><h3>Computer & Laptop Service</h3><p>Diagnosis, troubleshooting and general computer or laptop servicing.</p></article>
+          <article class="card"><div class="card-icon">🖨️</div><h3>Printer Service</h3><p>Printer troubleshooting and maintenance to help your printer work smoothly.</p></article>
+          <article class="card"><div class="card-icon">🧴</div><h3>Toner Refill</h3><p>Toner refill service for supported laser printer cartridges.</p></article>
+          <article class="card"><div class="card-icon">🪟</div><h3>Windows Installation</h3><p>Windows installation and setup assistance for compatible computers.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-panel"><h3>Friendly service. Practical solutions.</h3><p>We aim to make computer and printer support straightforward, helpful and convenient.</p><ul class="checks"><li>Clear communication</li><li>Support for everyday computer needs</li><li>Local service in Rajapalayam area</li></ul></div>
+        <div class="about-copy"><div class="eyebrow">About JK Computer Services</div><h2>Keeping your devices working</h2><p>Whether your laptop needs attention, your printer needs servicing or you need help setting up Windows, contact JK Computer Services to discuss the issue.</p><a class="btn btn-primary" href="https://wa.me/919443455930?text=Hello%2C%20I%20would%20like%20to%20know%20about%20your%20services." target="_blank" rel="noopener">Ask about a service</a></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">Contact us</div><h2>Need help with your device?</h2><p>Get in touch with JK Computer Services for service enquiries.</p></div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-item"><div class="icon">📞</div><div><small>Phone / WhatsApp</small><a href="tel:+919443455930">94434 55930</a></div></div>
+            <div class="contact-item"><div class="icon">📍</div><div><small>Business address</small><strong>53/145, Big Bazaar Street,<br>Rajapalayam, Virudhunagar, Tamil Nadu</strong></div></div>
+            <div class="contact-item"><div class="icon">🕒</div><div><small>Working hours</small><strong>Please contact us to confirm</strong></div></div>
+          </div>
+          <div class="map-placeholder"><div class="pin">📍</div><h3>Visit or contact us</h3><p>53/145, Big Bazaar Street, Rajapalayam, Virudhunagar</p><a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=53%2F145%20Big%20Bazaar%20Street%20Rajapalayam%20Virudhunagar" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-row"><span>© <span id="year"></span> JK Computer Services. All rights reserved.</span><span>Computer • Laptop • Printer Service</span></div></footer>
+  <a class="float-wa" href="https://wa.me/919443455930?text=Hello%20JK%20Computer%20Services%2C%20I%20need%20help." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">WhatsApp ↗</a>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
