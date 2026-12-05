@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JK Computer Services | Computer, Laptop & Printer Support</title>
+  <meta name="description" content="JK Computer Services provides reliable computer and laptop service, printer service, toner refill and Windows installation. Contact us for dependable tech support.">
+  <meta name="theme-color" content="#0A0F1F">
+  <meta property="og:title" content="JK Computer Services | Your Trusted Technology Partner">
+  <meta property="og:description" content="Computer, laptop and printer services, toner refill and Windows installation.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%230B6BFF'/%3E%3Cpath d='M18 13v17q0 6-8 5M27 13v22M39 13L27 25l12 10' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Reusable SVG icons and logo -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <defs>
+      <linearGradient id="grad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#0B6BFF"/><stop offset="1" stop-color="#00D4FF"/>
+      </linearGradient>
+    </defs>
+    <symbol id="logo" viewBox="0 0 48 48">
+      <path d="M24 2l19 11v22L24 46 5 35V13z" fill="#0d1730" stroke="url(#grad)" stroke-width="2"/>
+      <path d="M20 15v15q0 5-8 4" fill="none" stroke="#F5F7FF" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M26 15v19M36 15L26 25l10 9" fill="none" stroke="#00D4FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><path d="M5 5h14v11H5zM2 19h20"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 7.2 7 12a7 7 0 01-14 0c0-4.800 7-12 7-12zM9 15a3 3 0 003 3"/></symbol>
+    <symbol id="i-window" viewBox="0 0 24 24"><path d="M3 5l8-1v7H3zM13 3.700L21 3v8h-8zM3 13h8v7l-8-1zM13 13h8v8l-8-.700z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.500 6.500a4 4 0 015-3.800L17 5.200 18.800 7l2.500-2.500a4 4 0 01-5.300 5L7.500 20a2.100 2.100 0 01-3-3L14 8.500z"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM8 14s1.500 2 4 2 4-2 4-2M9 9h.010M15 9h.010"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 10-13h-7z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-12a7 7 0 00-14 0c0 5.800 7 12 7 12zM12 6.500a2.500 2.500 0 100 5 2.500 2.500 0 000-5z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 20l1.300-4A8.500 8.500 0 118 18.700zM8.500 10h7M8.500 13.500h4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  </svg>
+
+  <header class="header" id="header">
+    <nav class="container nav" aria-label="Main">
+      <a href="#home" class="brand"><svg><use href="#logo"/></svg><span>JK <small>Computer Services</small></span></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+      <ul class="menu" id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="btn btn-primary btn-small">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Computer &amp; Printer Services</p>
+          <h1 id="hero-title">Your Trusted <span class="gradient-text">Technology Partner</span></h1>
+          <p class="lead">Reliable computer, laptop and printer services that keep your home and business working. From repairs to toner refills, we've got you covered.</p>
+          <div class="actions">
+            <a href="#services" class="btn btn-primary">Explore Services <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a href="#contact" class="btn btn-ghost">Contact Us</a>
+          </div>
+          <ul class="tags"><li>Laptops</li><li>Desktops</li><li>Printers</li><li>Windows</li></ul>
+        </div>
+        <div class="art reveal">
+          <svg viewBox="0 0 520 440" role="img" aria-label="Illustration of a laptop connected to a printer and security shield">
+            <circle cx="260" cy="220" r="190" class="orbit"/>
+            <circle cx="260" cy="220" r="140" class="orbit orbit-2"/>
+            <path class="circuit" d="M90 120h70l40 50M430 110h-60l-35 55M410 340h-50l-30-35"/>
+            <rect x="120" y="140" width="280" height="175" rx="16" fill="#0d1730" stroke="url(#grad)" stroke-width="2"/>
+            <path d="M85 325h350l-22 22H107z" fill="#17264a" stroke="#0B6BFF"/>
+            <use href="#logo" x="218" y="170" width="84" height="84"/>
+            <rect x="180" y="270" width="160" height="8" rx="4" fill="#1c2c52"/>
+            <rect x="180" y="270" width="110" height="8" rx="4" fill="url(#grad)"/>
+            <g class="float">
+              <rect x="40" y="75" width="86" height="86" rx="20" class="chip"/>
+              <use href="#i-printer" x="60" y="95" width="46" height="46" class="line"/>
+            </g>
+            <g class="float delay">
+              <rect x="394" y="65" width="86" height="86" rx="20" class="chip"/>
+              <use href="#i-shield" x="414" y="85" width="46" height="46" class="line"/>
+            </g>
+            <g class="float delay-2">
+              <rect x="390" y="300" width="86" height="86" rx="20" class="chip"/>
+              <use href="#i-tool" x="410" y="320" width="46" height="46" class="line"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container split">
+        <div class="panel reveal">
+          <svg viewBox="0 0 440 340" role="img" aria-label="Illustration of a computer being diagnosed">
+            <rect x="50" y="35" width="340" height="220" rx="16" fill="#0A0F1F" stroke="url(#grad)" stroke-width="2"/>
+            <path d="M50 75h340" stroke="#1c2c52"/>
+            <circle cx="72" cy="55" r="5" fill="#0B6BFF"/><circle cx="90" cy="55" r="5" fill="#00D4FF"/>
+            <path class="pulse" d="M75 165h70l20-45 35 90 30-65 18 20h117" fill="none" stroke="url(#grad)" stroke-width="4"/>
+            <path d="M190 255l-12 45h84l-12-45M140 302h160" fill="none" stroke="#0B6BFF" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">About Us</p>
+          <h2 id="about-title">Technology support you can rely on</h2>
+          <p>JK Computer Services helps individuals and businesses keep their computers and printers running smoothly. We handle everyday problems with care, clear communication and practical solutions.</p>
+          <p>We are committed to reliable technical support: understanding the issue properly, explaining your options in simple language and doing the work with attention to detail.</p>
+          <ul class="checks"><li>Clear explanation of the problem</li><li>Careful handling of your devices and data</li><li>Solutions suited to your needs</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Our Services</p>
+          <h2 id="services-title">Everything your devices need</h2>
+          <p>Focused services for computers and printers, all in one place.</p>
+        </header>
+        <div class="grid">
+          <article class="card reveal">
+            <span class="icon-box"><svg class="icon"><use href="#i-laptop"/></svg></span>
+            <h3>Computer &amp; Laptop Service</h3>
+            <p>Diagnosis, repair, upgrades and maintenance for slow or faulty desktops and laptops.</p>
+            <a href="#contact" data-service="Computer & Laptop Service">Enquire now <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="card reveal">
+            <span class="icon-box"><svg class="icon"><use href="#i-printer"/></svg></span>
+            <h3>Printer Service</h3>
+            <p>Help with paper jams, poor print quality, connectivity issues and routine servicing.</p>
+            <a href="#contact" data-service="Printer Service">Enquire now <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="card reveal">
+            <span class="icon-box"><svg class="icon"><use href="#i-drop"/></svg></span>
+            <h3>Toner Refill</h3>
+            <p>Toner refilling to restore crisp, clear prints and make better use of your cartridges.</p>
+            <a href="#contact" data-service="Toner Refill">Enquire now <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="card reveal">
+            <span class="icon-box"><svg class="icon"><use href="#i-window"/></svg></span>
+            <h3>Windows Installation</h3>
+            <p>Clean Windows setup with drivers, updates and essential configuration.</p>
+            <a href="#contact" data-service="Windows Installation">Enquire now <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Why Choose Us</p>
+          <h2 id="why-title">Service built around your trust</h2>
+        </header>
+        <ul class="grid features">
+          <li class="reveal"><span class="icon-box"><svg class="icon"><use href="#i-shield"/></svg></span><h3>Reliable Service</h3><p>Dependable work with attention to getting the problem solved properly.</p></li>
+          <li class="reveal"><span class="icon-box"><svg class="icon"><use href="#i-tool"/></svg></span><h3>Professional Support</h3><p>Respectful, knowledgeable help with advice you can understand.</p></li>
+          <li class="reveal"><span class="icon-box"><svg class="icon"><use href="#i-smile"/></svg></span><h3>Customer Satisfaction</h3><p>We listen to your needs and aim for a result you are happy with.</p></li>
+          <li class="reveal"><span class="icon-box"><svg class="icon"><use href="#i-bolt"/></svg></span><h3>Quick Response</h3><p>Prompt replies to your enquiries so you can get back to work sooner.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container split split-top">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let's fix your tech problem</h2>
+          <p>Tell us what's wrong and we'll help you with the next step.</p>
+          <address>
+            <p class="info"><span class="icon-box"><svg class="icon"><use href="#i-phone"/></svg></span><span><strong>Phone</strong>94434 55930</span></p>
+            <p class="info"><span class="icon-box"><svg class="icon"><use href="#i-pin"/></svg></span><span><strong>Location</strong>53\145, Big Bazaar street, Rajapalayam, Virudhunager , Tamilnadu</span></p>
+          </address>
+          <a href="#contact" class="btn btn-whatsapp" id="whatsappBtn"><svg class="icon"><use href="#i-chat"/></svg> Chat on WhatsApp</a>
+          <p class="status" id="waStatus" role="status"></p>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your full name" required aria-describedby="nameError">
+            <p class="error" id="nameError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number" required aria-describedby="phoneError">
+            <p class="error" id="phoneError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" maxlength="500" placeholder="Describe your problem" required aria-describedby="messageError"></textarea>
+            <p class="error" id="messageError" aria-live="polite"></p>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send via WhatsApp</button>
+          <p class="status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="brand"><svg><use href="#logo"/></svg><span>JK <small>Computer Services</small></span></a>
+        <p>Your trusted technology partner for computer and printer services.</p>
+      </div>
+      <nav aria-label="Footer"><h3>Navigation</h3><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#why">Why Choose Us</a><a href="#contact">Contact</a></nav>
+      <nav aria-label="Services"><h3>Services</h3><a href="#services">Computer &amp; Laptop Service</a><a href="#services">Printer Service</a><a href="#services">Toner Refill</a><a href="#services">Windows Installation</a></nav>
+      <div><h3>Contact</h3><p>Phone: 94434 55930</p><p>Address: 53\145,Big Bazaar Street, Rajapalayam, Virudhunager, Tamilnadu</p></div>
+    </div>
+    <p class="container copyright">&copy; <span id="year">2026</span> JK Computer Services. All rights reserved.</p>
+  </footer>
+</body>
+</html>
